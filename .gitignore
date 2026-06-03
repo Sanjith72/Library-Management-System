@@ -1,0 +1,23 @@
+# Compiled Java class files
+*.class
+
+# Serialized data files
+*.dat
+
+# Build output directories
+out/
+target/
+bin/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
